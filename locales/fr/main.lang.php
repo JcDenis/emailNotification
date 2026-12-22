@@ -29,3 +29,6 @@ L10n::$locales['You received a new comment on your blog:'] = 'Vous avez reçu un
 L10n::$locales['published'] = 'publié';
 L10n::$locales['unpublished'] = 'hors ligne';
 L10n::$locales['pending'] = 'en attente';
+L10n::$locales['SMTP account (optional):'] = 'Compte SMTP à utiliser (optionnel) :';
+L10n::$locales['E-mail address used as the sender of notifications. Leave empty to use the address of each recipient.'] = 'Adresse e-mail utilisée comme expéditeur des notifications. Laissez vide pour utiliser l\'adresse de chaque destinataire.';
+L10n::$locales['SMTP account must be a valid e-mail address'] = 'Le compte SMTP doit être une adresse e-mail valide';

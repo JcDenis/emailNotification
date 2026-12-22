@@ -32,6 +32,8 @@ class Backend
 
         App::behavior()->addBehaviors([
             'adminPreferencesFormV2'      => BackendBehaviors::preferencesForm(...),
+            'adminBlogPreferencesFormV2'    => BackendBehaviors::blogPreferencesForm(...),
+            'adminBeforeBlogSettingsUpdate' => BackendBehaviors::updateBlogSettings(...),
             'adminUserForm'               => BackendBehaviors::userForm(...),
             'adminAfterUserCreate'        => BackendBehaviors::updateUser(...),
             'adminAfterUserUpdate'        => BackendBehaviors::updateUser(...),

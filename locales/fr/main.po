@@ -73,3 +73,12 @@ msgstr "hors ligne"
 
 msgid "pending"
 msgstr "en attente"
+
+msgid "SMTP account (optional):"
+msgstr "Compte SMTP à utiliser (optionnel) :"
+
+msgid "E-mail address used as the sender of notifications. Leave empty to use the address of each recipient."
+msgstr "Adresse e-mail utilisée comme expéditeur des notifications. Laissez vide pour utiliser l'adresse de chaque destinataire."
+
+msgid "SMTP account must be a valid e-mail address"
+msgstr "Le compte SMTP doit être une adresse e-mail valide"

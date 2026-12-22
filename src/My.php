@@ -25,6 +25,13 @@ class My extends MyPlugin
     public const PREF_ID = 'notify';
 
     /**
+     * Blog setting: e-mail account used to send notifications.
+     *
+     * @var     string  SMTP_ACCOUNT
+     */
+    public const SMTP_ACCOUNT = 'smtp_account';
+
+    /**
      * Notification modes.
      *
      * @var     array<int, string>  MODES

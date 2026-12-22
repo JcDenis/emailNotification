@@ -134,8 +134,12 @@ class Frontend
                 // --BEHAVIOR-- emailNotificationAppendToEmail -- Cursor
                 $msg .= App::behavior()->callBehavior('emailNotificationAppendToEmail', $cur);
 
+                // Sender: the account of the blog settings, else the address of the recipient
+                $account = App::blog()->settings()->get(My::id())->getStr(My::SMTP_ACCOUNT, false);
+                $from    = $account !== '' ? Mail::B64Header(str_replace(':', '-', App::blog()->name())) . ' <' . $account . '>' : '';
+
                 foreach ($ulist as $email) {
-                    $h = array_merge(['From: ' . $email], $headers);
+                    $h = array_merge(['From: ' . ($from !== '' ? $from : $email)], $headers);
                     Mail::sendMail($email, $subject, $msg, $h);
                 }
             }

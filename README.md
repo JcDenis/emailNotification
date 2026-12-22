@@ -27,6 +27,8 @@ Dotclear plugins repository. (See Dotclear's documentation to know how do this)
 
 Go to ''user preferences'' => fieldset ''others options'', fill in form.
 
+An optional sender account can be set in blog settings.
+
 ## LINKS
 
 * [User guide (in French)](https://github.com/JcDenis/emailNotification/blob/master/docs/fr/utilisation.md)

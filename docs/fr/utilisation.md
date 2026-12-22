@@ -2,16 +2,17 @@
 
 Email notification vous envoie un e-mail à chaque nouveau commentaire laissé sur le blog. Chaque utilisateur choisit s'il veut être prévenu et pour quels billets.
 
-Ce plugin n'a pas de page d'administration : le réglage se fait dans les préférences de chaque utilisateur.
+Ce plugin n'a pas de page d'administration : le réglage se fait dans les préférences de chaque utilisateur, et le compte d'envoi dans les paramètres du blog.
 
 ## Sommaire
 
 1. [Ce qu'il faut avant de commencer](#ce-quil-faut-avant-de-commencer)
 2. [Régler sa notification](#régler-sa-notification)
 3. [Régler la notification d'un autre utilisateur](#régler-la-notification-dun-autre-utilisateur)
-4. [Qui reçoit quoi](#qui-reçoit-quoi)
-5. [Le contenu de l'e-mail](#le-contenu-de-le-mail)
-6. [Bon à savoir](#bon-à-savoir)
+4. [Choisir le compte d'envoi](#choisir-le-compte-denvoi)
+5. [Qui reçoit quoi](#qui-reçoit-quoi)
+6. [Le contenu de l'e-mail](#le-contenu-de-le-mail)
+7. [Bon à savoir](#bon-à-savoir)
 
 ## Ce qu'il faut avant de commencer
 
@@ -32,6 +33,12 @@ Ce plugin n'a pas de page d'administration : le réglage se fait dans les préf�
 ## Régler la notification d'un autre utilisateur
 
 Un administrateur peut régler la notification de chaque utilisateur dans **Système > Utilisateurs**, en modifiant la fiche de l'utilisateur. La même liste y est proposée. Elle est aussi proposée à la création d'un utilisateur.
+
+## Choisir le compte d'envoi
+
+Par défaut, l'expéditeur de l'e-mail est l'adresse du destinataire. Certains serveurs refusent ou classent en spam ces messages. Dans **Paramètres du blog**, bloc **Notification par e-mail**, indiquez dans **Compte SMTP à utiliser (optionnel)** l'adresse que votre serveur a le droit d'utiliser : elle devient l'expéditeur de toutes les notifications de ce blog, avec le nom du blog.
+
+Le plugin n'enregistre ni serveur ni mot de passe : il indique seulement l'adresse d'expédition, comme le plugin contactMe.
 
 ## Qui reçoit quoi
 
@@ -67,6 +74,6 @@ Le lien **Modifier ce commentaire** ouvre le commentaire dans l'administration ;
 
 ## Bon à savoir
 
-* **Pas de réglage par blog** : la notification est un réglage de l'utilisateur, il est le même sur tous ses blogs.
+* **Un réglage par utilisateur** : le choix d'être prévenu est le même sur tous ses blogs. Seul le compte d'envoi se règle par blog.
 * **Un seul e-mail par destinataire** pour chaque commentaire, envoyé immédiatement, sans regroupement.
 * **Les rétroliens** sont aussi des commentaires : ils sont notifiés comme les autres.
