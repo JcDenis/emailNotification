@@ -93,8 +93,8 @@ class Frontend
 
                 $notification_pref = My::getUserMode($users->strField('user_id'));
 
-                if ($notification_pref == 'all'
-                || ($notification_pref == 'mine' && $users->strField('user_id') == $rs->strField('user_id'))) {
+                if ($notification_pref === 'all'
+                || ($notification_pref === 'mine' && $users->strField('user_id') == $rs->strField('user_id'))) {
                     $ulist[$users->strField('user_id')] = $users->strField('user_email');
                 }
             }
