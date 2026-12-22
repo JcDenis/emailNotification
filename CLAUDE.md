@@ -22,7 +22,8 @@ Required Dotclear and PHP versions: see `_define.php`.
 * `src/Frontend.php`: public side: behaviors, template tags and URL handlers registration.
 * `src/Install.php`: install and update, default settings.
 * `src/My.php`: module helpers (`My::id()`, settings, permissions).
-* Behaviors used: `publicAfterCommentCreate`, `adminPreferencesFormV2`, `adminUserForm`, `adminAfterUserCreate`, `adminAfterUserUpdate`, `adminAfterUserOptionsUpdate`.
+* Behaviors used: `publicAfterCommentCreate`, `adminPreferencesFormV2`, `adminUserForm`, `adminAfterUserCreate`, `adminAfterUserUpdate`, `adminAfterUserOptionsUpdate`,
+  `adminBlogPreferencesFormV2`, `adminBeforeBlogSettingsUpdate` (blog setting `smtp_account`, only used as sender address).
 
 ## Pitfalls
 
