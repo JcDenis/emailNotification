@@ -1,3 +1,8 @@
+emailNotification 2.7 - 2026.12.22
+===========================================================
+* [new] Blog setting to choose the SMTP account used as sender of notifications (#1)
+* [refactor] Apply Rector suggestions
+
 emailNotification 2.6 - 2026.11.15
 ===========================================================
 * [fix] Translated comment status and admin link in notification mail
