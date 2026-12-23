@@ -38,6 +38,8 @@ Un administrateur peut régler la notification de chaque utilisateur dans **Syst
 
 Par défaut, l'expéditeur de l'e-mail est l'adresse du destinataire. Certains serveurs refusent ou classent en spam ces messages. Dans **Paramètres du blog**, bloc **Notification par e-mail**, indiquez dans **Compte SMTP à utiliser (optionnel)** l'adresse que votre serveur a le droit d'utiliser : elle devient l'expéditeur de toutes les notifications de ce blog, avec le nom du blog.
 
+![Le compte d'envoi dans les paramètres du blog](img/reglages-blog.png)
+
 Le plugin n'enregistre ni serveur ni mot de passe : il indique seulement l'adresse d'expédition, comme le plugin contactMe.
 
 ## Qui reçoit quoi
